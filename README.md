@@ -23,7 +23,7 @@ Inicio, catálogo, M1, ficha técnica imprimible, S70, aplicaciones, servicio t�
 
 ## Diseño de Rigel
 
-Títulos en Poppins Bold (700), encabezados pequeños en Poppins Regular (400), párrafos en Inter Medium (500) y tamaños basados en Rigel Colombia. Portada con tres panorámicas y segundo carrusel con seis materiales: el titular y el párrafo permanecen fijos, solo cambian las fotografías. Los indicadores circulares permiten seleccionar y navegar con teclado. No hay controles de pausa. La portada avanza cada 6 segundos y materiales cada 5.5 segundos; se respeta movimiento reducido. La altura de la portada la calcula CSS Grid con las tres diapositivas en la misma celda; los slides ocultos conservan el espacio y quedan fuera de la interacción.
+Títulos en Poppins SemiBold (600), encabezados pequeños en Poppins Regular (400), párrafos en Inter Medium (500) y tamaños basados en Rigel Colombia. Portada con tres panorámicas y segundo carrusel con seis materiales: el titular y el párrafo permanecen fijos, solo cambian las fotografías. Los indicadores circulares permiten seleccionar y navegar con teclado. No hay controles de pausa. La portada avanza cada 6 segundos y materiales cada 5.5 segundos; se respeta movimiento reducido. La altura de la portada la calcula CSS Grid con las tres diapositivas en la misma celda; los slides ocultos conservan el espacio y quedan fuera de la interacción.
 
 “Quiénes somos” reproduce el texto y directorio de Colombia con México primero y `https://rigelsa.com/mx/`. Los mapas usan siluetas continuas de Natural Earth, sin tramas de puntos. La portada incluye el mapa local de México y Mérida. El pie conserva su color oscuro y un mensaje sobre experiencia internacional y atención cercana, con los apartados y datos de Colombia adaptados a México.
 
@@ -102,3 +102,8 @@ La medición JavaScript anterior modificaba estilos inline y, con la política C
 La portada utiliza las nuevas fotografías del propietario: champú en el primer slide y pouch en el segundo, con textos centrados en la codificación. El CTA compartido «Solicitar cotización» abre WhatsApp México. Las etiquetas del mapa de Latinoamérica quedan al 70% de su tamaño anterior y sus seis países destacados al 60% de opacidad. El botón flotante incorpora un movimiento breve y halo cada 7 segundos; se detiene al pasar el cursor o enfocar y respeta movimiento reducido.
 
 La actualización actual para cPanel se entrega como paquete completo, con las cuatro imágenes WebP nuevas, las páginas regeneradas y la hoja CSS versionada. El parche de cuatro archivos de la revisión anterior solo corresponde a la corrección del carrusel; no contiene estas nuevas fotografías.
+
+
+## Tipografía más ligera, 30 de noviembre de 2026
+
+Los títulos de todas las secciones utilizan Poppins SemiBold 600, sustituyendo Bold 700 sin cambiar familia, tamaño ni distribución. También se actualizan los encabezados de tablas, el título local de México, el índice del blog y el pie compartido. Las 36 páginas precargan la fuente SemiBold y usan una URL de CSS nueva para evitar la versión anterior en caché.
