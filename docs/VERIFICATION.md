@@ -107,3 +107,12 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Estilos calculados de portada: familia Poppins y peso 600 en hero, aplicaciones, presencia, productos, soporte y cotización; párrafos Inter 500.
 - Vista móvil inglesa 390 × 844: Poppins 600, sin desbordamiento horizontal; hero estable de 651.22 px.
 - Las 36 páginas precargan SemiBold y enlazan rigel.css?v=20261130-semibold. Build, JavaScript y 1.470 rutas locales correctos.
+
+
+## Directorio y mapas, 30 de noviembre de 2026
+
+- Seis SVG individuales con fill-opacity 0.6, sin atenuación adicional por CSS. Tamaño calculado en escritorio: 216 × 230.39 px, 20% más que 180 × 192.
+- Directorio en ambos idiomas con dl/dt/dd y campos en orden: dirección, teléfono, correo, horario, sitio web; datos ausentes omitidos. Colombia muestra Bogotá y Barranquilla; Ecuador conserva Guayaquil y Quito.
+- Ocho enlaces por ciudad con destino wa.me correcto, fondo transparente, icono y texto verde #087c2f. Se conserva el contacto flotante global animado.
+- Etiqueta de Mérida visualmente separada del contorno en Inicio; posición vinculada al mismo SVG al hacer zoom.
+- Build de 36 páginas, 1.470 rutas locales y JavaScript correctos. Vista móvil inglesa sin desbordamiento en documento ni en cuerpos de las seis tarjetas. Se conserva Poppins SemiBold 600.

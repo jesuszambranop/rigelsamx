@@ -71,3 +71,10 @@ El mapa de Latinoamérica mantiene sus contornos y etiquetas negras sin líneas 
 ## Poppins SemiBold, 30 de noviembre de 2026
 
 `Poppins-SemiBold.ttf` procede del repositorio oficial Google Fonts: https://github.com/google/fonts/blob/main/ofl/poppins/Poppins-SemiBold.ttf. Peso OS/2 verificado: 600. Reutiliza la licencia SIL OFL incluida. Sustituye Bold como fuente activa de títulos y como precarga; Regular 400 e Inter Medium 500 conservan su función.
+
+
+## Directorio y etiqueta local, 30 de noviembre de 2026
+
+Los SVG individuales de México, Colombia, Ecuador, Brasil, Venezuela y Chile usan fill-opacity 0.6, igual que los países destacados en el mapa general; su opacidad de elemento es 1 para evitar una segunda atenuación. La etiqueta de Mérida permanece en el mismo viewBox, ahora en x=355, y=210, sin línea guía ni superposición HTML.
+
+Orden de campos y teléfonos por ciudad contrastados con el código público de Ecuador: https://rigelsa.com/js/app.js?v=20261110-3 (directorio de sedes). Se conserva la URL México rigelsa.com/mx/, los datos y horarios comerciales ya configurados para este sitio; no se copian los estilos ni el antiguo dominio rigel-mexico.com.
