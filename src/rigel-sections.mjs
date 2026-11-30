@@ -6,7 +6,7 @@ export function rigelSections(config,{en,t,asset,btn,wa}) {
   const slides = [
     ['hero-shampoo',t('Codificación portátil para tus productos.','Handheld coding for your products.'),t('Ingresa la información e imprime en tu envase.','Enter the information and print on your container.'),t('M1 junto a una botella de champú con fechas y lote impresos','M1 beside a shampoo bottle with printed dates and batch code')],
     ['hero-pouch',t('Fechas y lotes. Directo en tu producto.','Dates and batch codes. Right on your product.'),t('Codifica tus empaques con fechas y lotes claros y legibles.','Code your packaging with clear, legible dates and batch numbers.'),t('Empaque pouch con fecha de fabricación, vencimiento y lote impresos','Pouch packaging with printed production date, expiry date and batch code')],
-    ['hero-alimentos',t('Identifica cada producto.','Identify every product.'),t('Consulta tu aplicación con Rigel México: M1, tinta S70 y orientación para tu material.','Discuss your application with Rigel Mexico: M1, S70 ink and guidance for your material.'),t('M1 y lata de alimento','M1 and a food can')]
+    ['hero-tienda',t('Identifica cada producto.','Identify every product.'),t('Consulta tu aplicación con Rigel México: M1, tinta S70 y orientación para tu material.','Discuss your application with Rigel Mexico: M1, S70 ink and guidance for your material.'),t('M1 y lata de atún con fecha y lote en una tienda de barrio','M1 and tuna can with date and batch code in a neighborhood shop')]
   ];
   const materials = [
     ['carton',t('Cartón','Paperboard'),t('Envase de leche de cartón con fecha y lote','Milk carton with date and batch code')],
