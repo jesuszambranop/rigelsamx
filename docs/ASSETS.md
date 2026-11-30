@@ -88,3 +88,10 @@ Referencia solicitada: https://rigelsa.com/productos.html. Estructura y comporta
 ## Tercer slide de Inicio, 30 de noviembre de 2026
 
 Fotografía suministrada por el propietario: Impresora azul en tienda de barrio.png. Se conserva la composición y se convierte a hero-tienda-960.webp (960 × 399) y hero-tienda-1920.webp (1920 × 799), WebP calidad 92. Se reemplaza la foto anterior de la lata en el tercer slide, en español e inglés. Los nombres nuevos de archivo evitan reutilizar la imagen antigua en caché.
+
+
+## Conservas y referencia editorial de Colombia, 30 de noviembre de 2026
+
+Imagen suministrada por el propietario: Códigos de lote en conservas artesanales.png. Se convierte sin cambiar su composición a hero-conservas-960.webp (960 × 400) y hero-conservas-1920.webp (1920 × 800), WebP calidad 92. Sustituye únicamente la fotografía del segundo slide de Inicio, en español e inglés.
+
+Referencias de redacción consultadas: https://rigelsa.com/co/js/products.js?v=982bb5be20c58f53 (descripciones de M1/S70) y https://rigelsa.com/co/js/app.js?v=832f8222be13a745 (supportBlock). La versión México adapta la redacción a su catálogo M1/S70, con cambios de vocabulario y tono de tú. No se trasladan las especificaciones numéricas de Colombia ni otros modelos de su catálogo.

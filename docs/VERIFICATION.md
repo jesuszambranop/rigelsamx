@@ -136,3 +136,13 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Contacto inglés en móvil 390 × 844: animación running, duración 2.4 s y escala 1.00208, sin desbordamiento (documento de 375 px).
 - Las 36 páginas incluyen exactamente un botón flotante y la nueva versión de CSS 20261130-pulse. Las dos portadas usan la imagen nueva en el tercer slide; los otros slides mantienen sus imágenes.
 - Build: 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.
+
+
+## Revisión editorial de M1 y soporte, 30 de noviembre de 2026
+
+- Revisadas las descripciones comerciales de M1/S70 y los mensajes de Inicio, catálogo, aplicaciones, soporte y contacto, con traducción inglesa correspondiente. Se conserva el párrafo exacto solicitado anteriormente para el slide de champú.
+- Servicio técnico adaptado al enfoque de Colombia: mantenimiento preventivo/correctivo, evaluación de síntomas y pasos para restablecer operación; solo M1. Solicitar conserva contacto.html?producto=soporte. El formulario no cambia ni exige adjuntos.
+- Segundo slide con hero-conservas-1920.webp cargado y altura estable de 540 px en escritorio. Móvil inglés 390 × 844: hero de 681.53 px, versión hero-conservas-960.webp y documento de 375 px sin desbordamiento.
+- Página inglesa de soporte revisada en móvil: texto completo, CTA correcto y pulso whatsapp-breathe activo. Bloque de servicio revisado visualmente en escritorio.
+- Las tablas técnicas de src/products.mjs y la ficha M1 permanecen sin cambios. Solo se actualiza la redacción comercial; no se incorporan modelos, garantías o prestaciones no autorizados.
+- Build: 36 páginas y 1.468 rutas locales correctas, JavaScript y git diff --check sin errores.
