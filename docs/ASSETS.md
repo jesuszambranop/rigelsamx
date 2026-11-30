@@ -95,3 +95,8 @@ Fotografía suministrada por el propietario: Impresora azul en tienda de barrio.
 Imagen suministrada por el propietario: Códigos de lote en conservas artesanales.png. Se convierte sin cambiar su composición a hero-conservas-960.webp (960 × 400) y hero-conservas-1920.webp (1920 × 800), WebP calidad 92. Sustituye únicamente la fotografía del segundo slide de Inicio, en español e inglés.
 
 Referencias de redacción consultadas: https://rigelsa.com/co/js/products.js?v=982bb5be20c58f53 (descripciones de M1/S70) y https://rigelsa.com/co/js/app.js?v=832f8222be13a745 (supportBlock). La versión México adapta la redacción a su catálogo M1/S70, con cambios de vocabulario y tono de tú. No se trasladan las especificaciones numéricas de Colombia ni otros modelos de su catálogo.
+
+
+## Sustitución del segundo slide por escena en tienda
+
+Imagen del propietario: Tarro, salsa y granola en tienda.png. Se convierte a hero-conservas-tienda-960.webp y hero-conservas-tienda-1920.webp conservando proporción y encuadre, con WebP calidad 92. Reemplaza la fotografía anterior de conservas solo en el segundo slide del bloque principal de Inicio, en ES/EN. Los textos comerciales, el orden del carrusel y las demás imágenes permanecen iguales.
