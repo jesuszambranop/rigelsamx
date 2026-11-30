@@ -112,3 +112,10 @@ Los títulos de todas las secciones utilizan Poppins SemiBold 600, sustituyendo 
 ## Mapas y directorio, 30 de noviembre de 2026
 
 Mérida se desplaza a la derecha y arriba dentro del mismo SVG del mapa local, dejando separación del contorno. Los seis mapas individuales usan el mismo azul al 60% de opacidad que Latinoamérica y un tamaño de referencia 20% mayor (216 × 230.4 px en escritorio), con adaptación al espacio disponible. Los enlaces de WhatsApp del directorio son icono verde y ciudad, sin fondo. Los campos se ordenan como en la referencia de Ecuador: dirección, teléfono, correo, horario y sitio web, mostrando solo los datos disponibles y conservando el diseño y la información comercial de México. Las dos ciudades de Colombia y Ecuador conservan sus contactos individuales.
+
+
+## Catálogo al estilo Ecuador, 30 de noviembre de 2026
+
+La página de productos reproduce la estructura del inventario de Ecuador: cabecera gris, búsqueda por modelo o aplicación, altura de impresión, filtros por tipo, contador y tarjetas con modelo, imagen, categoría, nombre y acceso a características. Solo incluye M1 y S70; conserva Poppins SemiBold 600 e Inter Medium. Cada tarjeta enlaza a su página existente. Su imagen se desplaza 3 px en 0.35 s al hover o foco de teclado, respetando movimiento reducido. La rejilla mantiene tres columnas en escritorio, dos en tablet y una en móvil, con solo los dos productos disponibles.
+
+El catálogo se genera en HTML en src/catalog.mjs. catalog.css y catalog.js solo cargan en productos.html y en/productos.html. Sin JavaScript permanecen visibles las dos tarjetas y sus enlaces; los controles aparecen únicamente al inicializar los filtros.
