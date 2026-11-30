@@ -127,3 +127,12 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Móvil inglés 390 × 844: una columna, ancho de documento 375 px sin desbordamiento, Poppins 600 en título; filtros y contador operativos.
 - Catálogo y controles compatibles con CSP de cPanel: sin estilos inline ni código insertado por eval. Controles ocultos sin JavaScript, tarjetas siempre disponibles en HTML.
 - Build y revisión: 36 páginas, 1.468 rutas locales correctas, sintaxis de catalog.js añadida al check existente.
+
+
+## Tercer slide y pulso de WhatsApp, 30 de noviembre de 2026
+
+- Tercer slide con hero-tienda-1920.webp cargado, imagen completa y altura estable de 540 px en escritorio bajo la CSP de cPanel.
+- Botón con whatsapp-breathe, duración 2.4 s, iteración infinita y estado running. Dos muestras de transform de escala: 1.03368 y 1.00686; se comprueba el cambio real de tamaño, sin los intervalos inmóviles de la animación anterior. Halo sincronizado cada 2.4 s.
+- Contacto inglés en móvil 390 × 844: animación running, duración 2.4 s y escala 1.00208, sin desbordamiento (documento de 375 px).
+- Las 36 páginas incluyen exactamente un botón flotante y la nueva versión de CSS 20261130-pulse. Las dos portadas usan la imagen nueva en el tercer slide; los otros slides mantienen sus imágenes.
+- Build: 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.

@@ -83,3 +83,8 @@ Orden de campos y teléfonos por ciudad contrastados con el código público de 
 ## Catálogo de Ecuador, 30 de noviembre de 2026
 
 Referencia solicitada: https://rigelsa.com/productos.html. Estructura y comportamiento contrastados con https://rigelsa.com/js/app.js?v=20261110-3 (tarjetaProducto/renderProductos) y https://rigelsa.com/css/styles.css?v=20260902-5 (tarjetas, filtros y hover). La animación final de referencia desplaza la imagen 3 px hacia arriba con transición de 0.35 s. Se reutilizan las fotografías originales locales m1-700.webp y s70.webp, sin nuevas descargas ni alteraciones de productos. No se incorporan modelos, disponibilidad o precios de Ecuador.
+
+
+## Tercer slide de Inicio, 30 de noviembre de 2026
+
+Fotografía suministrada por el propietario: Impresora azul en tienda de barrio.png. Se conserva la composición y se convierte a hero-tienda-960.webp (960 × 399) y hero-tienda-1920.webp (1920 × 799), WebP calidad 92. Se reemplaza la foto anterior de la lata en el tercer slide, en español e inglés. Los nombres nuevos de archivo evitan reutilizar la imagen antigua en caché.
