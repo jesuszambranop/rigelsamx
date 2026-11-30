@@ -107,3 +107,8 @@ La actualización actual para cPanel se entrega como paquete completo, con las c
 ## Tipografía más ligera, 30 de noviembre de 2026
 
 Los títulos de todas las secciones utilizan Poppins SemiBold 600, sustituyendo Bold 700 sin cambiar familia, tamaño ni distribución. También se actualizan los encabezados de tablas, el título local de México, el índice del blog y el pie compartido. Las 36 páginas precargan la fuente SemiBold y usan una URL de CSS nueva para evitar la versión anterior en caché.
+
+
+## Mapas y directorio, 30 de noviembre de 2026
+
+Mérida se desplaza a la derecha y arriba dentro del mismo SVG del mapa local, dejando separación del contorno. Los seis mapas individuales usan el mismo azul al 60% de opacidad que Latinoamérica y un tamaño de referencia 20% mayor (216 × 230.4 px en escritorio), con adaptación al espacio disponible. Los enlaces de WhatsApp del directorio son icono verde y ciudad, sin fondo. Los campos se ordenan como en la referencia de Ecuador: dirección, teléfono, correo, horario y sitio web, mostrando solo los datos disponibles y conservando el diseño y la información comercial de México. Las dos ciudades de Colombia y Ecuador conservan sus contactos individuales.
