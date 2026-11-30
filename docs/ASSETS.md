@@ -78,3 +78,8 @@ El mapa de Latinoamérica mantiene sus contornos y etiquetas negras sin líneas 
 Los SVG individuales de México, Colombia, Ecuador, Brasil, Venezuela y Chile usan fill-opacity 0.6, igual que los países destacados en el mapa general; su opacidad de elemento es 1 para evitar una segunda atenuación. La etiqueta de Mérida permanece en el mismo viewBox, ahora en x=355, y=210, sin línea guía ni superposición HTML.
 
 Orden de campos y teléfonos por ciudad contrastados con el código público de Ecuador: https://rigelsa.com/js/app.js?v=20261110-3 (directorio de sedes). Se conserva la URL México rigelsa.com/mx/, los datos y horarios comerciales ya configurados para este sitio; no se copian los estilos ni el antiguo dominio rigel-mexico.com.
+
+
+## Catálogo de Ecuador, 30 de noviembre de 2026
+
+Referencia solicitada: https://rigelsa.com/productos.html. Estructura y comportamiento contrastados con https://rigelsa.com/js/app.js?v=20261110-3 (tarjetaProducto/renderProductos) y https://rigelsa.com/css/styles.css?v=20260902-5 (tarjetas, filtros y hover). La animación final de referencia desplaza la imagen 3 px hacia arriba con transición de 0.35 s. Se reutilizan las fotografías originales locales m1-700.webp y s70.webp, sin nuevas descargas ni alteraciones de productos. No se incorporan modelos, disponibilidad o precios de Ecuador.

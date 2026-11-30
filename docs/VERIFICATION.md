@@ -116,3 +116,14 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Ocho enlaces por ciudad con destino wa.me correcto, fondo transparente, icono y texto verde #087c2f. Se conserva el contacto flotante global animado.
 - Etiqueta de Mérida visualmente separada del contorno en Inicio; posición vinculada al mismo SVG al hacer zoom.
 - Build de 36 páginas, 1.470 rutas locales y JavaScript correctos. Vista móvil inglesa sin desbordamiento en documento ni en cuerpos de las seis tarjetas. Se conserva Poppins SemiBold 600.
+
+
+## Catálogo de productos, 30 de noviembre de 2026
+
+- Catálogo con dos tarjetas HTML, M1 y S70, precategorías Codificadora/Tintas y altura 12.7 mm. Filtro de texto sin sensibilidad a tildes; contador singular/plural y estado vacío con restablecimiento, en ES/EN.
+- Prueba de interacción en navegador: Tintas → 1 S70; texto sin coincidencias → 0 y estado vacío; restablecer → 2; portatil → 1 M1; altura 12.7 → 2. Inglés solvent → 1 S70.
+- Clic en cada tarjeta abre m1.html y s70.html respectivamente. Páginas de detalle conservadas sin cambios.
+- Foco de teclado en M1: transform matrix con desplazamiento Y=-3 y transición 0.35 s. Hover usa la misma regla; movimiento reducido desactiva desplazamiento y transición.
+- Móvil inglés 390 × 844: una columna, ancho de documento 375 px sin desbordamiento, Poppins 600 en título; filtros y contador operativos.
+- Catálogo y controles compatibles con CSP de cPanel: sin estilos inline ni código insertado por eval. Controles ocultos sin JavaScript, tarjetas siempre disponibles en HTML.
+- Build y revisión: 36 páginas, 1.468 rutas locales correctas, sintaxis de catalog.js añadida al check existente.
