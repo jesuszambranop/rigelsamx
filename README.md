@@ -119,3 +119,8 @@ Mérida se desplaza a la derecha y arriba dentro del mismo SVG del mapa local, d
 La página de productos reproduce la estructura del inventario de Ecuador: cabecera gris, búsqueda por modelo o aplicación, altura de impresión, filtros por tipo, contador y tarjetas con modelo, imagen, categoría, nombre y acceso a características. Solo incluye M1 y S70; conserva Poppins SemiBold 600 e Inter Medium. Cada tarjeta enlaza a su página existente. Su imagen se desplaza 3 px en 0.35 s al hover o foco de teclado, respetando movimiento reducido. La rejilla mantiene tres columnas en escritorio, dos en tablet y una en móvil, con solo los dos productos disponibles.
 
 El catálogo se genera en HTML en src/catalog.mjs. catalog.css y catalog.js solo cargan en productos.html y en/productos.html. Sin JavaScript permanecen visibles las dos tarjetas y sus enlaces; los controles aparecen únicamente al inicializar los filtros.
+
+
+## Slide de atún y WhatsApp continuo, 30 de noviembre de 2026
+
+El tercer slide utiliza la foto «Impresora azul en tienda de barrio.png» del propietario, optimizada a hero-tienda-960.webp y hero-tienda-1920.webp, conservando los textos. El botón flotante de WhatsApp sustituye el movimiento intermitente por un acercamiento y alejamiento continuo de escala 1 a 1.07 cada 2.4 segundos, con halo sincronizado. Se aplica a las 36 páginas; pausa al hover/foco y respeta movimiento reducido. CSS versionado 20261130-pulse para renovar caché.
