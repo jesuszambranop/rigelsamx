@@ -99,3 +99,11 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - SVG validado: seis países con fill-opacity 0.6, etiquetas negras de 25.2 unidades y ninguna línea guía. Comprobación visual en Quiénes somos.
 - Hero de escritorio: 540 px, tres slides comparten espacio, solo el activo visible y cero estilos inline. Vista móvil inglesa de 390 × 844: 651.22 px, sin desbordamiento horizontal. Se conserva la CSP de cPanel y la corrección del carrusel.
 - Build y comprobación: 36 páginas, 1.470 rutas locales correctas, JavaScript y git diff --check sin errores. No cambia el backend PHP.
+
+
+## Peso de títulos, 30 de noviembre de 2026
+
+- Poppins SemiBold real, OS/2 usWeightClass 600 verificado en el archivo TTF; títulos e índice/tablas usan 600.
+- Estilos calculados de portada: familia Poppins y peso 600 en hero, aplicaciones, presencia, productos, soporte y cotización; párrafos Inter 500.
+- Vista móvil inglesa 390 × 844: Poppins 600, sin desbordamiento horizontal; hero estable de 651.22 px.
+- Las 36 páginas precargan SemiBold y enlazan rigel.css?v=20261130-semibold. Build, JavaScript y 1.470 rutas locales correctos.

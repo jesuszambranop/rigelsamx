@@ -66,3 +66,8 @@ Los textos y líneas guía de los mapas se guardan dentro de los SVG, con un ún
 Fotografías suministradas por el propietario: `Impresión industrial nítida en botella de champú (1).png` y `Pouch crema con código negro sobre mesa.png`. Se convierten a `hero-shampoo-{960,1920}.webp` y `hero-pouch-{960,1920}.webp` conservando encuadre y proporción, sin modificar el producto ni los códigos. Sustituyen las imágenes de champú y vitamina de los dos primeros slides en ambos idiomas.
 
 El mapa de Latinoamérica mantiene sus contornos y etiquetas negras sin líneas guía: tamaño de etiqueta 25.2 unidades (70% de 36) y opacidad 0.6 exclusivamente en los seis países azules.
+
+
+## Poppins SemiBold, 30 de noviembre de 2026
+
+`Poppins-SemiBold.ttf` procede del repositorio oficial Google Fonts: https://github.com/google/fonts/blob/main/ofl/poppins/Poppins-SemiBold.ttf. Peso OS/2 verificado: 600. Reutiliza la licencia SIL OFL incluida. Sustituye Bold como fuente activa de títulos y como precarga; Regular 400 e Inter Medium 500 conservan su función.
