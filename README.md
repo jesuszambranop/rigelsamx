@@ -124,3 +124,10 @@ El catálogo se genera en HTML en src/catalog.mjs. catalog.css y catalog.js solo
 ## Slide de atún y WhatsApp continuo, 30 de noviembre de 2026
 
 El tercer slide utiliza la foto «Impresora azul en tienda de barrio.png» del propietario, optimizada a hero-tienda-960.webp y hero-tienda-1920.webp, conservando los textos. El botón flotante de WhatsApp sustituye el movimiento intermitente por un acercamiento y alejamiento continuo de escala 1 a 1.07 cada 2.4 segundos, con halo sincronizado. Se aplica a las 36 páginas; pausa al hover/foco y respeta movimiento reducido. CSS versionado 20261130-pulse para renovar caché.
+
+
+## Revisión de textos y conservas, 30 de noviembre de 2026
+
+Se revisa la redacción comercial de Inicio, M1, S70, catálogo, aplicaciones, contacto y soporte en ambos idiomas, tomando como referencia el enfoque aprobado de Colombia: M1 portátil y compacta, pantalla táctil e impresión de fechas, lotes, textos, logotipos y códigos. El servicio técnico se centra en solicitudes de mantenimiento preventivo/correctivo y evaluación de fallas de impresión o funcionamiento. El botón «Solicitar» mantiene su enlace al formulario con soporte preseleccionado. Se conservan las especificaciones técnicas publicadas para México, el diseño y las animaciones.
+
+El segundo slide de Inicio utiliza la fotografía de conservas artesanales del propietario, con archivos hero-conservas-960.webp y hero-conservas-1920.webp. Los slides de champú y tienda se mantienen.
