@@ -161,3 +161,10 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Escritorio a 1258 px: seis tarjetas de 547.5 × 672.53 px. Móvil inglés a 390 × 844: seis tarjetas de 339 × 665.09 px. Sin desbordamiento del contenido o documento.
 - Se conserva la separación de 12 px entre título y primer campo, así como México primero y Ecuador segundo.
 - Build de 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.
+
+## WhatsApp alineado al pie, 1 de diciembre de 2026
+
+- Tarjetas con contenido superior independiente y fila de enlaces de ciudad empujada al pie mediante Flexbox y margin-top: auto. Se conservan las alturas iguales del directorio y el mapa lateral.
+- Escritorio: seis tarjetas de 682.53 px; fila de enlaces a 612.53 px del inicio de cada tarjeta y a 28 px del borde inferior.
+- Móvil inglés a 390 × 844: seis tarjetas de 675.09 px; enlaces a 24 px del borde inferior en todas. Sin desbordamiento.
+- Los ocho destinos de WhatsApp y el orden México/Ecuador permanecen intactos. Build: 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.
