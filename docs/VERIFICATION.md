@@ -154,3 +154,10 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Cada tarjeta usa su propia altura; campos separados por 12 px. Ecuador conserva las direcciones de Guayaquil y Quito en lectura vertical.
 - Revisión visual en escritorio bajo la CSP de cPanel. Móvil inglés a 390 × 844: seis tarjetas y documento sin desbordamiento; mapa reducido para dar prioridad al ancho del texto.
 - Build: 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.
+
+## Tarjetas del mismo tamaño, 1 de diciembre de 2026
+
+- Directorio con filas de igual altura mediante CSS Grid (grid-auto-rows: 1fr) y tarjetas estiradas. Las seis comparten la altura requerida por el contenido más extenso, sin cortar datos y conservando espacios vacíos donde hay menos información.
+- Escritorio a 1258 px: seis tarjetas de 547.5 × 672.53 px. Móvil inglés a 390 × 844: seis tarjetas de 339 × 665.09 px. Sin desbordamiento del contenido o documento.
+- Se conserva la separación de 12 px entre título y primer campo, así como México primero y Ecuador segundo.
+- Build de 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.
