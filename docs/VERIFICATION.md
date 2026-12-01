@@ -146,3 +146,11 @@ Pendiente únicamente en el hosting definitivo: configurar/verificar el transpor
 - Página inglesa de soporte revisada en móvil: texto completo, CTA correcto y pulso whatsapp-breathe activo. Bloque de servicio revisado visualmente en escritorio.
 - Las tablas técnicas de src/products.mjs y la ficha M1 permanecen sin cambios. Solo se actualiza la redacción comercial; no se incorporan modelos, garantías o prestaciones no autorizados.
 - Build: 36 páginas y 1.468 rutas locales correctas, JavaScript y git diff --check sin errores.
+
+## Directorio compacto, 1 de diciembre de 2026
+
+- Orden del directorio en ambos idiomas: México, Ecuador, Colombia, Brasil, Venezuela y Chile. Se mantienen los datos y enlaces de cada país.
+- Mapas colocados al lateral del contenido, sin reservar un encabezado de 230 px. Separación calculada entre el título del país y el primer campo: 12 px en las seis tarjetas.
+- Cada tarjeta usa su propia altura; campos separados por 12 px. Ecuador conserva las direcciones de Guayaquil y Quito en lectura vertical.
+- Revisión visual en escritorio bajo la CSP de cPanel. Móvil inglés a 390 × 844: seis tarjetas y documento sin desbordamiento; mapa reducido para dar prioridad al ancho del texto.
+- Build: 36 páginas, 1.468 rutas locales y JavaScript correctos; git diff --check sin errores.
